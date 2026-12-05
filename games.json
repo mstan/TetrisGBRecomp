@@ -1,0 +1,16 @@
+{
+  "format": 2,
+  "id": "tetris-gb",
+  "name": "Tetris",
+  "engine_revision": "1fec38289667fa376edfd10c791f283f3008f64d",
+  "default": "tetris",
+  "games": {
+    "tetris": {
+      "title": "Tetris",
+      "model": "dmg",
+      "sha256": "7fde11dd4e594a6905deccd57943d2909ecb37665a030741c42155aeb346323b",
+      "boxart": "assets/boxart/tetris.tga",
+      "legacy_save": "Tetris"
+    }
+  }
+}
