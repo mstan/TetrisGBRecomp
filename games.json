@@ -2,7 +2,7 @@
   "format": 2,
   "id": "tetris-gb",
   "name": "Tetris",
-  "engine_revision": "58a893b698823eb3d59213cb162b29df4a3f7eee",
+  "engine_revision": "4d6619b631b64c490e9f8ab392864a847ab9425f",
   "default": "tetris",
   "games": {
     "tetris": {
