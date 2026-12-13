@@ -19,3 +19,15 @@ Arrow keys move, Z is A, X is B, Enter is Start, and Right Shift is Select. Esc 
 The original game uses a fixed 160 by 144 playfield and has no battery-backed save. No widescreen control is offered. Current-build checkpoints and rewind are provided by the engine.
 
 Older releases and their build instructions refer to the previous implementation. This source revision does not claim new Linux, Steam Deck or multiplayer qualification.
+
+## License
+
+For this project's code covered by the [PolyForm Noncommercial License](LICENSE),
+[PERMISSIONS.md](PERMISSIONS.md) grants standing permission for voluntary
+donations, sponsorships, and advertising revenue, including support for broader
+development initiatives. Payment must not buy access to the software, games
+built with it, or their updates, features, or game content, including early access.
+
+Matthew Stanley has authority from the relevant copyright holders to grant
+these permissions for the project's PolyForm-covered code. Third-party
+components and code explicitly licensed under other terms retain those terms.
